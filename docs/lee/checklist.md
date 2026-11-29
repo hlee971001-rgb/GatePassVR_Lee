@@ -331,5 +331,5 @@ Unity에서 실제로 확인한 항목만 체크한다. 추측으로 체크하�
 - [x] Airport_Lee: StepSuccessRelay의 CarryAlong에 ScenarioManager 연결
 - [x] EditMode 테스트 3개 추가(CarryAlongTests), 69/69
 - [x] Quest 확인: 보안검색 바닥에 여권·탑승권 없음 (11/25 이씨 확인)
-- [ ] Quest 확인: 탑승구 도착 때 발옆에 옴, 스캔(S4-1·S4-2) 진행
+- [x] Quest 확인: 탑승구 도착 때 발옆에 옴, 스캔(S4-1·S4-2) 진행 (11/29 이씨 확인, Windows PC 빌드)
 
